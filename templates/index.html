@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>RAG Document Assistant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h2>RAG Document Assistant</h2>
+            <p>Powered by Google Gemini</p>
+        </div>
+
+        <!-- Document Upload Section -->
+
+        <div class="upload-section">
+
+            <h3>Upload Document</h3>
+
+            <form id="upload-form">
+
+                <input
+                    type="file"
+                    id="file"
+                    accept=".txt"
+                    required
+                >
+
+                <button id="upload-button" type="submit">
+                    Upload Document
+                </button>
+
+            </form>
+
+            <p id="upload-status">
+                Checking document status...
+            </p>
+
+        </div>
+
+        <!-- Chat Section -->
+
+        <div id="chat-box" class="chat-box">
+
+            <div class="bot-message">
+                Welcome! Ask questions about the uploaded document.
+            </div>
+
+        </div>
+
+        <!-- Question Input -->
+
+        <form id="chat-form" class="input-container">
+
+            <input
+                type="text"
+                id="question"
+                placeholder="Ask your question..."
+                autocomplete="off"
+                required
+            >
+
+            <button id="send-button" type="submit">
+                Send
+            </button>
+
+        </form>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}">
+    </script>
+
+</body>
+
+</html>

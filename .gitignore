@@ -1,0 +1,9 @@
+file.env
+.env
+env/
+env1/
+env312/
+rag_env/
+.vs/
+__pycache__/
+*.pyc
